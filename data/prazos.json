@@ -1,0 +1,38 @@
+[
+{
+"id": "pz-1",
+"data": "2026-08-26",
+"agencia": "ANVISA / Brasil",
+"quem": "Médicos e serviços de saúde no Brasil",
+"oque": "Uso de IA na prática médica passa a seguir a Resolução CFM 2.454/2026.",
+"forca": "Lei ou norma vinculante",
+"fonte": "https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto"
+},
+{
+"id": "pz-2",
+"data": "2027-08-02",
+"agencia": "EMA / UE",
+"quem": "Startups e fabricantes que querem testar IA na UE",
+"oque": "Cada país-membro deve ter ao menos um sandbox regulatório de IA.",
+"forca": "Lei ou norma vinculante",
+"fonte": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+},
+{
+"id": "pz-3",
+"data": "2027-12-02",
+"agencia": "EMA / UE",
+"quem": "Provedores e usuários de IA de alto risco fora de produtos regulados (Anexo III)",
+"oque": "Obrigações de alto risco do AI Act passam a valer.",
+"forca": "Lei ou norma vinculante",
+"fonte": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+},
+{
+"id": "pz-4",
+"data": "2028-08-02",
+"agencia": "EMA / UE",
+"quem": "Fabricantes de dispositivos médicos e IVDs com IA vendidos na UE",
+"oque": "Cumprir o alto risco do AI Act (dados, transparência, supervisão humana, gestão de risco) além do MDR/IVDR.",
+"forca": "Lei ou norma vinculante",
+"fonte": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+}
+]

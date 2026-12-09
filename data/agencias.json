@@ -1,0 +1,72 @@
+[
+{
+"ordem": 1,
+"agencia": "FDA",
+"regiao": "EUA",
+"papel": "Regulador de produto (dispositivos e medicamentos)",
+"resumo": "Desregula software de baixo risco; finais de ciclo de vida de IA e PCCP geral e draft de GenAI previstos até set 2027."
+},
+{
+"ordem": 2,
+"agencia": "EMA / UE",
+"regiao": "União Europeia",
+"papel": "Regulador de medicamentos + legislação europeia",
+"resumo": "Dispositivos com IA seguem MDR/IVDR e AI Act em paralelo; alto risco a partir de 2 ago 2028 e revisão do MDR em tramitação."
+},
+{
+"ordem": 3,
+"agencia": "MHRA",
+"regiao": "Reino Unido",
+"papel": "Regulador de produto",
+"resumo": "Constrói regime próprio após aceitar as 44 recomendações da National Commission."
+},
+{
+"ordem": 4,
+"agencia": "NICE",
+"regiao": "Reino Unido",
+"papel": "Avaliação de tecnologias (HTA)",
+"resumo": "Decide adoção no NHS por efetividade e custo; muitas IAs em early value assessment."
+},
+{
+"ordem": 5,
+"agencia": "Health Canada",
+"regiao": "Canadá",
+"papel": "Regulador de produto",
+"resumo": "Guidance de ML com PCCP desde 2025; foco crescente em ciclo de vida."
+},
+{
+"ordem": 6,
+"agencia": "TGA",
+"regiao": "Austrália",
+"papel": "Regulador de produto",
+"resumo": "Regulação tecnologicamente agnóstica; draft de PCCP em consulta e guidance sobre scribes digitais."
+},
+{
+"ordem": 7,
+"agencia": "PMDA / MHLW",
+"regiao": "Japão",
+"papel": "Regulador de produto",
+"resumo": "IDATEN e aprovação em duas etapas; draft de pontos de revisão para GenAI, nenhum aprovado ainda."
+},
+{
+"ordem": 8,
+"agencia": "NMPA",
+"regiao": "China",
+"papel": "Regulador de produto",
+"resumo": "Primeiro Classe III com LLM (segundo relatos), norma nacional e revisão da diretriz de IA em consulta."
+},
+{
+"ordem": 9,
+"agencia": "ANVISA / Brasil",
+"regiao": "Brasil",
+"papel": "Regulador de produto (+ CFM e Congresso)",
+"resumo": "RDC 657/2022 em revisão; CFM já regula a conduta médica; marco legal pendente."
+},
+{
+"ordem": 10,
+"agencia": "OMS / IMDRF",
+"regiao": "Global",
+"papel": "Normativo e harmonização",
+"resumo": "GMLP e framework de ciclo de vida servem de base comum para as agências."
+}
+]

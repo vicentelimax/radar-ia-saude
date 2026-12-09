@@ -1,0 +1,482 @@
+[
+{
+"agencia": "FDA",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "PCCP específica de IA final desde dez 2024; PCCP geral e ciclo de vida de IA na lista A do ano fiscal 2027.",
+"marco": "fda-00"
+},
+{
+"agencia": "FDA",
+"dimensao": "IA generativa",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Discussion paper (ago 2026) e breakthrough; draft de GenAI em saúde mental planejado.",
+"marco": "fda-05"
+},
+{
+"agencia": "FDA",
+"dimensao": "Enquadramento de software",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "CDS e General Wellness revisadas em jan 2026.",
+"marco": "fda-02"
+},
+{
+"agencia": "FDA",
+"dimensao": "IA em medicamentos",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Draft de credibilidade (2025) + 10 princípios com EMA.",
+"marco": "fda-01"
+},
+{
+"agencia": "FDA",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Sem sandbox formal identificado.",
+"marco": null
+},
+{
+"agencia": "FDA",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel da FDA.",
+"marco": null
+},
+{
+"agencia": "EMA / UE",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Proposta de revisão do MDR/IVDR (dez 2025) introduz PCCP; em tramitação.",
+"marco": "eu-00"
+},
+{
+"agencia": "EMA / UE",
+"dimensao": "IA generativa",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Obrigações do AI Act para modelos de propósito geral desde ago 2025; nada específico de saúde.",
+"marco": "eu-09"
+},
+{
+"agencia": "EMA / UE",
+"dimensao": "Enquadramento de software",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "MDCG 2025-6 esclarece MDR/IVDR × AI Act; draft de diretrizes de alto risco (mai 2026).",
+"marco": "eu-01"
+},
+{
+"agencia": "EMA / UE",
+"dimensao": "IA em medicamentos",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Reflection paper + 10 princípios com FDA.",
+"marco": "eu-02"
+},
+{
+"agencia": "EMA / UE",
+"dimensao": "Sandbox / pilotos",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Sandboxes nacionais obrigatórios até ago 2027.",
+"marco": "eu-05"
+},
+{
+"agencia": "EMA / UE",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "MHRA",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Princípios conjuntos; guidance nacional prometida para dez 2026, ainda não publicada.",
+"marco": "mhra-05"
+},
+{
+"agencia": "MHRA",
+"dimensao": "IA generativa",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Coberta nas recomendações da National Commission.",
+"marco": "mhra-03"
+},
+{
+"agencia": "MHRA",
+"dimensao": "Enquadramento de software",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Consulta de qualificação e classificação prevista para a primavera de 2027.",
+"marco": "mhra-06"
+},
+{
+"agencia": "MHRA",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "MHRA",
+"dimensao": "Sandbox / pilotos",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "AI Airlock na fase 3.",
+"marco": "mhra-04"
+},
+{
+"agencia": "MHRA",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Papel do NICE.",
+"marco": null
+},
+{
+"agencia": "NICE",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel do NICE.",
+"marco": null
+},
+{
+"agencia": "NICE",
+"dimensao": "IA generativa",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Relatório da DSU sobre frontier AI.",
+"marco": "nice-04"
+},
+{
+"agencia": "NICE",
+"dimensao": "Enquadramento de software",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel do NICE.",
+"marco": null
+},
+{
+"agencia": "NICE",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "NICE",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "NICE",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "Programa HealthTech com várias IAs avaliadas.",
+"marco": "nice-05"
+},
+{
+"agencia": "Health Canada",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "PCCP na guidance pré-mercado de ML (2025).",
+"marco": "hc-01"
+},
+{
+"agencia": "Health Canada",
+"dimensao": "IA generativa",
+"nivel": 0,
+"situacao": "Avaliado",
+"nota": "Nenhuma orientação específica encontrada.",
+"marco": null
+},
+{
+"agencia": "Health Canada",
+"dimensao": "Enquadramento de software",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Guidance de ML e cinco guidances de ciclo de vida (2026).",
+"marco": "hc-02"
+},
+{
+"agencia": "Health Canada",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "Health Canada",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "Health Canada",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel da agência.",
+"marco": null
+},
+{
+"agencia": "TGA",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Draft guidance de PCCP em consulta (abr–jun 2026), alinhada ao IMDRF.",
+"marco": "tga-03"
+},
+{
+"agencia": "TGA",
+"dimensao": "IA generativa",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Guidance sobre scribes digitais com IA.",
+"marco": "tga-02"
+},
+{
+"agencia": "TGA",
+"dimensao": "Enquadramento de software",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "Guidance clara sobre quando IA é dispositivo médico.",
+"marco": "tga-02"
+},
+{
+"agencia": "TGA",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "TGA",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "TGA",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel da agência.",
+"marco": null
+},
+{
+"agencia": "PMDA / MHLW",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "Sistema IDATEN de planos de mudança.",
+"marco": "pmda-01"
+},
+{
+"agencia": "PMDA / MHLW",
+"dimensao": "IA generativa",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Draft de pontos de revisão para dispositivos com GenAI (set 2026); nenhum aprovado.",
+"marco": "pmda-03"
+},
+{
+"agencia": "PMDA / MHLW",
+"dimensao": "Enquadramento de software",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Aprovação em duas etapas e consulta dedicada a SaMD.",
+"marco": "pmda-01"
+},
+{
+"agencia": "PMDA / MHLW",
+"dimensao": "IA em medicamentos",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "PMDA articula expectativas de validação de IA.",
+"marco": null
+},
+{
+"agencia": "PMDA / MHLW",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "PMDA / MHLW",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel da agência.",
+"marco": null
+},
+{
+"agencia": "NMPA",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Pontos de revisão para produtos 'large-model' em preparação.",
+"marco": "nmpa-04"
+},
+{
+"agencia": "NMPA",
+"dimensao": "IA generativa",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "Primeiro Classe III com LLM aprovado, segundo relatos (mai 2026).",
+"marco": "nmpa-02"
+},
+{
+"agencia": "NMPA",
+"dimensao": "Enquadramento de software",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "Diretrizes desde 2022, revisão 2026 em consulta + norma GB/T 47941.1-2026.",
+"marco": "nmpa-04"
+},
+{
+"agencia": "NMPA",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Plano foca IA na própria regulação, não em submissões.",
+"marco": "nmpa-01"
+},
+{
+"agencia": "NMPA",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "NMPA",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Fora do papel da agência.",
+"marco": null
+},
+{
+"agencia": "ANVISA / Brasil",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 0,
+"situacao": "Avaliado",
+"nota": "RDC 657 sem mecanismo de PCCP; revisão prevista.",
+"marco": "br-03"
+},
+{
+"agencia": "ANVISA / Brasil",
+"dimensao": "IA generativa",
+"nivel": 0,
+"situacao": "Avaliado",
+"nota": "Sem norma específica.",
+"marco": null
+},
+{
+"agencia": "ANVISA / Brasil",
+"dimensao": "Enquadramento de software",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "RDC 657/2022 cobre SaMD.",
+"marco": "br-01"
+},
+{
+"agencia": "ANVISA / Brasil",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "ANVISA / Brasil",
+"dimensao": "Sandbox / pilotos",
+"nivel": 1,
+"situacao": "Avaliado",
+"nota": "Edital de avaliação de dispositivos inovadores (2026).",
+"marco": "br-06"
+},
+{
+"agencia": "ANVISA / Brasil",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "OMS / IMDRF",
+"dimensao": "Ciclo de vida / PCCP",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Framework N93 de ciclo de vida em draft.",
+"marco": "glob-03"
+},
+{
+"agencia": "OMS / IMDRF",
+"dimensao": "IA generativa",
+"nivel": 2,
+"situacao": "Avaliado",
+"nota": "Guidance da OMS sobre LMMs (2024).",
+"marco": "glob-01"
+},
+{
+"agencia": "OMS / IMDRF",
+"dimensao": "Enquadramento de software",
+"nivel": 3,
+"situacao": "Avaliado",
+"nota": "GMLP N88 e documentos de SaMD do IMDRF.",
+"marco": "glob-02"
+},
+{
+"agencia": "OMS / IMDRF",
+"dimensao": "IA em medicamentos",
+"nivel": null,
+"situacao": "Não pesquisado",
+"nota": "Não pesquisado.",
+"marco": null
+},
+{
+"agencia": "OMS / IMDRF",
+"dimensao": "Sandbox / pilotos",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Não aplicável.",
+"marco": null
+},
+{
+"agencia": "OMS / IMDRF",
+"dimensao": "Avaliação de valor (HTA)",
+"nivel": null,
+"situacao": "Não se aplica",
+"nota": "Não aplicável.",
+"marco": null
+}
+]
